@@ -2,7 +2,7 @@
 
 * **[[Strona Główna|Home]]**
 * **Inżynieria i Kod**
-  * [[Instalacja i Uruchomienie `uv`|Installation]]
+  * [[Instalacja i Uruchomienie|Installation]]
   * [[Architektura Systemu|Architecture]]
   * [[Moduł NLP (`spaCy`)]|NLP-Module]]
 * **Badania i Ewaluacja**
