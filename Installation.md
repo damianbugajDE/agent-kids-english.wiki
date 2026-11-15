@@ -10,7 +10,7 @@ Poniższa instrukcja przeprowadzi Cię przez proces konfiguracji środowiska pro
 
 ## 🚀 Instrukcja krok po kroku
 
-### 1. Sklonowanie repozytorium
+### 1. Sklonowanie i konfiguracja repozytorium
 Otwórz terminal w wybranym katalogu i pobierz projekt:
 ```bash
 git clone [https://github.com/TWOJA_NAZWA_UZYTKOWNIKA/TWOJA_NAZWA_REPO.git](https://github.com/TWOJA_NAZWA_UZYTKOWNIKA/TWOJA_NAZWA_REPO.git)
