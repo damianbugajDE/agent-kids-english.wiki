@@ -4,7 +4,7 @@
 * **Inżynieria i Kod**
   * [[Instalacja i Uruchomienie|Installation]]
   * [[Architektura Systemu|Architecture]]
-  * [[Moduł NLP (`spaCy`)]|NLP-Module]]
+  * [[Moduł NLP (spaCy)]|NLP-Module]]
 * **Badania i Ewaluacja**
   * [[Metodologia Badań|Methodology]]
   * [[Scenariusz Testów Użyteczności|Usability-Testing]]
