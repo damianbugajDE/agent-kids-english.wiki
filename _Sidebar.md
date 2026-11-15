@@ -2,9 +2,9 @@
 
 * **[[Strona Główna|Home]]**
 * **Inżynieria i Kod**
-  * [[Instalacja i Uruchomienie (`uv`)]|Installation]]
+  * [[Instalacja i Uruchomienie (`uv`)|Installation]]
   * [[Architektura Systemu|Architecture]]
-  * [[Moduł NLP (`spaCy`)]|NLP-Module]]
+  * [[Moduł NLP (`spaCy`)|NLP-Module]]
 * **Badania i Ewaluacja**
   * [[Metodologia Badań|Methodology]]
   * [[Scenariusz Testów Użyteczności|Usability-Testing]]
