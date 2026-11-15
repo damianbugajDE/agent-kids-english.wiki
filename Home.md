@@ -16,8 +16,8 @@ Projekt łączy nowoczesne narzędzia inżynierii oprogramowania oraz zaawansowa
 * **Warstwa AI / LLM:** Modele językowe zintegrowane poprzez bezpieczne API z mechanizmami ochronnymi (*guardrails*).
 
 ## 📚 Szybka nawigacja po dokumentacji
-* [[Instalacja i Uruchomienie (`uv`)|Installation]]
+* [[Instalacja i Uruchomienie|Installation]]
 * [[Architektura Systemu|Architecture]]
-* [[Moduł NLP (`spaCy`)|NLP-Module]]
+* [[Moduł NLP (spaCy)|NLP-Module]]
 * [[Metodologia Badań|Methodology]]
 * [[Struktura Pracy Dyplomowej|Thesis-Structure]]
